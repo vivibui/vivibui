@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="294" viewBox="0 0 1200 294" role="img" aria-label="Vivian Bui — AI agents and developer tools">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="294" viewBox="0 0 1200 294" role="img" aria-label="Vivian Bui — AI + Data + Cloud">
 <defs>
  <linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#25142f"/><stop offset=".58" stop-color="#431f46"/><stop offset="1" stop-color="#7e385e"/></linearGradient>
  <radialGradient id="pearl" cx=".32" cy=".22" r=".81">
@@ -21,5 +21,5 @@
 <use xlink:href="#star" transform="translate(609 63) scale(.6)"/><use xlink:href="#star" transform="translate(693 262) scale(.5)"/>
 <g fill="#ffcbde"><circle cx="720" cy="49" r="2"/><circle cx="579" cy="211" r="3"/><circle cx="1149" cy="235" r="2"/><circle cx="1030" cy="46" r="3"/><circle cx="811" cy="245" r="3"/><circle cx="633" cy="125" r="2"/></g>
 <text x="65" y="171" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="124" letter-spacing="-5" fill="#fff1ea">Vivian Bui</text>
-<text x="76" y="228" fill="#ffc4da" font-family="monospace" font-size="22" letter-spacing="4">AI AGENTS + DEVELOPER TOOLS</text>
+<text x="76" y="228" fill="#ffc4da" font-family="monospace" font-size="22" letter-spacing="4">AI + Data + Cloud</text>
 </svg>

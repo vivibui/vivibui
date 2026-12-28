@@ -1,25 +1,27 @@
-<img src="./orbit.svg" width="100%" alt="Vivian Bui — AI agents and developer tools">
+<img src="./orbit.svg" width="100%" alt="Vivian Bui — AI + Data + Cloud">
 
-Hi, I’m Vivian! I build tools for people who work with AI agents on AWS. I keep coming back to one question. **How do we make it easy to see what an agent did and decide when a person should step in?**
+Hi, I’m Vivian! I build AI applications on AWS and use data to explore questions in healthcare and public policy.
 
 ## ✦ Open source on AWS
 
-**[AnyCompany Bank](https://github.com/aws-samples/sample-FAST-applications/tree/main/samples/anycompany-bank)** · [My contribution ↗](https://github.com/aws-samples/sample-FAST-applications/pull/175)  
-I built a customer onboarding demo on Amazon Bedrock AgentCore. Credit and compliance agents review each case in parallel, then a supervisor combines their findings and recommends approval, rejection, or human review.
+### AI platforms & developer tools
 
-**[Agentic Value Accelerator](https://github.com/aws-samples/sample-agentic-value-accelerator)** · [v2.5 ↗](https://github.com/aws-samples/sample-agentic-value-accelerator/pull/34) · [v3.0 ↗](https://github.com/aws-samples/sample-agentic-value-accelerator/pull/57)  
-I built the governance dashboard and catalogs for tools, knowledge sources, and prompts. I also added AWS Security Agent and a shortcut that signs operators into the right AWS console.
+- **[Agentic Value Accelerator](https://github.com/aws-samples/sample-agentic-value-accelerator)** helps teams deploy AI agents, manage their tools and knowledge sources, and track costs and risks.
+- **[AI-DLC Workflows](https://github.com/awslabs/aidlc-workflows)** guides coding agents from requirements through design, implementation, and testing, with checkpoints for human review.
+- **[Collaborative AI-DLC](https://github.com/aws-samples/sample-collaborative-ai-dlc)** gives teammates and their coding agents a shared workspace to plan and build the same feature together.
+- **[Autonomous Background Coding Agents](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents)** runs coding tasks in isolated AWS environments and opens pull requests for review.
+- **[Architecture Compliance Review](https://github.com/aws-samples/sample-intelligent-architecture-review)** turns engineering policies into rules and checks design documents against them.
 
-**[AI-DLC Workflows](https://github.com/awslabs/aidlc-workflows)** · [Design previews ↗](https://github.com/awslabs/aidlc-workflows/pull/2889) · [Parallel design work ↗](https://github.com/awslabs/aidlc-workflows/pull/4461)  
-I added clickable previews so teams can approve a design before an agent writes code. The workflow carries those decisions through implementation and testing.
+### Financial applications
 
-**[Collaborative AI-DLC](https://github.com/aws-samples/sample-collaborative-ai-dlc)** · [CodeCommit fix ↗](https://github.com/aws-samples/sample-collaborative-ai-dlc/pull/642)  
-I fixed timeouts in the file browser for large repositories by fetching files in batches instead of making a separate request for every folder.
+- **[AnyCompany Bank](https://github.com/aws-samples/sample-FAST-applications/tree/main/samples/anycompany-bank)** runs credit and compliance checks in parallel on Amazon Bedrock AgentCore, then recommends approval, rejection, or human review.
+- **[A2A Advisory Trading](https://github.com/aws-samples/sample-agentic-frameworks-on-aws/tree/main/a2a-protocol/a2a-advisory-trading)** uses the Agent2Agent protocol to coordinate investment analysis, risk assessment, and trade execution.
+- **[Financial Analysis Agent](https://github.com/aws-samples/sample-agentic-frameworks-on-aws/tree/main/langchain/financial-agent)** analyzes financial data, answers questions, and generates downloadable reports.
+- **[Meridian Risk](https://github.com/awslabs/agentcore-samples/pull/1950)** · *Open proposal* — An AgentCore blueprint that combines credit and compliance reviews into a customer risk score and an auditable onboarding decision.
 
 ## ✧ Selected projects
 
-- **[Emergency Room Simulation](https://github.com/vivibui/er-sim)** · I used Python and R to compare ways of prioritizing patients as the waiting room fills up.
-- **[Blue Moon Cinema](https://github.com/vivibui/bluemoon)** · A movie booking app built with JavaScript and Spring Boot. Pick a showtime, reserve seats, and revisit past bookings.
-- **[The Resource Center](https://github.com/vivibui/TXACC-The-Resource-Center)** · I managed a team building a training and communication platform for a Texas nonprofit.
+- **[Emergency Room Simulation](https://github.com/vivibui/er-sim)** uses Python and R to compare patient prioritization strategies as emergency rooms get busier.
+- **[Policy Research](https://github.com/vivibui/policy-research)** explores election irregularities, U.S. Supreme Court ideology, financial literacy, and healthcare spending in Kenya.
 
-[Explore my merged pull requests ↗](https://github.com/search?q=author%3Avivibui+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests)
+[Explore my public pull requests ↗](https://github.com/search?q=author%3Avivibui+is%3Apr+is%3Apublic&type=pullrequests)
