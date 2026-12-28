@@ -4,20 +4,20 @@
 
 ### AI platforms & developer tools
 
-- **[Agentic Value Accelerator](https://github.com/aws-samples/sample-agentic-value-accelerator)** helps teams deploy AI agents, manage their tools and knowledge sources, and track costs and risks.
-- **[AI-DLC Workflows](https://github.com/awslabs/aidlc-workflows)** guides coding agents from requirements through design, implementation, and testing, with checkpoints for human review.
-- **[Collaborative AI-DLC](https://github.com/aws-samples/sample-collaborative-ai-dlc)** gives teammates and their coding agents a shared workspace to plan and build the same feature together.
-- **[Autonomous Background Coding Agents](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents)** runs coding tasks in isolated AWS environments and opens pull requests for review.
-- **[Architecture Compliance Review](https://github.com/aws-samples/sample-intelligent-architecture-review)** turns engineering policies into rules and checks design documents against them.
+- **[Agentic Value Accelerator](https://github.com/aws-samples/sample-agentic-value-accelerator)** — An open-source AI platform for building, deploying, and governing agents on Amazon Bedrock AgentCore. Teams can start from reference apps or generate an application from a guided prompt.
+- **[AI-DLC Workflows](https://github.com/awslabs/aidlc-workflows)** — A software development framework that guides AI coding assistants from requirements through testing, with human approval at key decisions.
+- **[Collaborative AI-DLC](https://github.com/aws-samples/sample-collaborative-ai-dlc)** — A real-time workspace where teams direct multiple coding agents in parallel and trace each pull request back to the requirements and decisions behind it.
+- **[Autonomous Background Coding Agents](https://github.com/aws-samples/sample-autonomous-cloud-coding-agents)** — A cloud service that runs coding agents in isolated AWS environments to turn tickets into pull requests, review code, and address feedback.
+- **[Architecture Compliance Review](https://github.com/aws-samples/sample-intelligent-architecture-review)** — An AI review tool that checks architecture documents and diagrams against engineering standards and cites the evidence for each finding.
 
 ### Financial applications
 
-- **[AnyCompany Bank](https://github.com/aws-samples/sample-FAST-applications/tree/main/samples/anycompany-bank)** runs credit and compliance checks in parallel on Amazon Bedrock AgentCore, then recommends approval, rejection, or human review.
-- **[A2A Advisory Trading](https://github.com/aws-samples/sample-agentic-frameworks-on-aws/tree/main/a2a-protocol/a2a-advisory-trading)** uses the Agent2Agent protocol to coordinate investment analysis, risk assessment, and trade execution.
+- **[AnyCompany Bank](https://github.com/aws-samples/sample-FAST-applications/tree/main/samples/anycompany-bank)** — A corporate onboarding demo that shows how Amazon Bedrock AgentCore limits which tools credit and compliance agents can use during Know Your Customer (KYC) checks.
+- **[A2A Advisory Trading](https://github.com/aws-samples/sample-agentic-frameworks-on-aws/tree/main/a2a-protocol/a2a-advisory-trading)** — A serverless trading advisory system that uses the Agent2Agent protocol to connect agents specializing in investment analysis, risk assessment, and trade execution.
 
 ## ✧ Selected projects
 
-- **[Emergency Room Simulation](https://github.com/vivibui/er-sim)** uses Python and R to compare patient prioritization strategies as emergency rooms get busier.
-- **[Policy Research](https://github.com/vivibui/policy-research)** explores election irregularities, U.S. Supreme Court ideology, financial literacy, and healthcare spending in Kenya.
+- **[Emergency Room Simulation](https://github.com/vivibui/er-sim)** — A simulation study in Python and R comparing how different rules for assigning beds after triage affect patient wait times as the emergency room fills up.
+- **[Policy Research](https://github.com/vivibui/policy-research)** — Four data studies on election irregularities in Russia, ideology on the U.S. Supreme Court, financial literacy across demographic groups, and healthcare spending in Kenya.
 
 [Explore my public pull requests ↗](https://github.com/search?q=author%3Avivibui+is%3Apr+is%3Apublic&type=pullrequests)
