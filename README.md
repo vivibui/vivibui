@@ -1,6 +1,6 @@
 <img src="./orbit.svg" width="100%" alt="Vivian Bui — AI + Data + Cloud">
 
-Hi, I’m Vivian! I build AI applications on AWS and use data to explore questions in healthcare and public policy.
+I build AI and data solutions on AWS.
 
 ## ✦ Open source on AWS
 
@@ -16,8 +16,6 @@ Hi, I’m Vivian! I build AI applications on AWS and use data to explore questio
 
 - **[AnyCompany Bank](https://github.com/aws-samples/sample-FAST-applications/tree/main/samples/anycompany-bank)** runs credit and compliance checks in parallel on Amazon Bedrock AgentCore, then recommends approval, rejection, or human review.
 - **[A2A Advisory Trading](https://github.com/aws-samples/sample-agentic-frameworks-on-aws/tree/main/a2a-protocol/a2a-advisory-trading)** uses the Agent2Agent protocol to coordinate investment analysis, risk assessment, and trade execution.
-- **[Financial Analysis Agent](https://github.com/aws-samples/sample-agentic-frameworks-on-aws/tree/main/langchain/financial-agent)** analyzes financial data, answers questions, and generates downloadable reports.
-- **[Meridian Risk](https://github.com/awslabs/agentcore-samples/pull/1950)** · *Open proposal* — An AgentCore blueprint that combines credit and compliance reviews into a customer risk score and an auditable onboarding decision.
 
 ## ✧ Selected projects
 
