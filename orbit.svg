@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="294" viewBox="0 0 1200 294" role="img" aria-label="Vivian Bui — AI agents and developer tools">
+<defs>
+ <linearGradient id="sky" x2="1" y2=".25"><stop stop-color="#25142f"/><stop offset=".58" stop-color="#431f46"/><stop offset="1" stop-color="#7e385e"/></linearGradient>
+ <radialGradient id="pearl" cx=".32" cy=".22" r=".81">
+ <stop stop-color="#fff9df"/><stop offset=".23" stop-color="#ffc4cc"/><stop offset=".55" stop-color="#ea739d"/><stop offset=".85" stop-color="#8d3879"/><stop offset="1" stop-color="#fca5c7"/></radialGradient>
+ <radialGradient id="halo"><stop stop-color="#ff91bd" stop-opacity=".6"/><stop offset="1" stop-color="#ed6493" stop-opacity="0"/></radialGradient>
+ <path id="star" d="M0-25Q1-2 17 0Q1 2 0 25Q-1 2-17 0Q-1-2 0-25" fill="#fff1d9"/>
+</defs>
+<rect width="1200" height="294" rx="24" fill="url(#sky)"/>
+<circle cx="930" cy="148" r="260" fill="url(#halo)"/>
+<g transform="translate(930 148) rotate(-21)" stroke="#ffccda" fill="none">
+ <ellipse rx="445" ry="145" opacity=".38"/><ellipse rx="342" ry="108" opacity=".5"/>
+ <ellipse rx="215" ry="41" stroke-width="4"/><ellipse rx="229" ry="48"/>
+ <circle r="99" fill="url(#pearl)"/>
+ <path d="M-215 0a215 41 0 0 0 430 0" stroke-width="4"/>
+ <path d="M-229 0a229 48 0 0 0 458 0"/>
+ <circle cx="-266" cy="-68" r="9" fill="url(#pearl)"/>
+ <circle cx="246" cy="75" r="15" fill="url(#pearl)"/>
+</g>
+<use xlink:href="#star" x="789" y="84"/><use xlink:href="#star" x="1075" y="203"/><use xlink:href="#star" transform="translate(1100 183) scale(.45)"/>
+<use xlink:href="#star" transform="translate(609 63) scale(.6)"/><use xlink:href="#star" transform="translate(693 262) scale(.5)"/>
+<g fill="#ffcbde"><circle cx="720" cy="49" r="2"/><circle cx="579" cy="211" r="3"/><circle cx="1149" cy="235" r="2"/><circle cx="1030" cy="46" r="3"/><circle cx="811" cy="245" r="3"/><circle cx="633" cy="125" r="2"/></g>
+<text x="65" y="171" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="124" letter-spacing="-5" fill="#fff1ea">Vivian Bui</text>
+<text x="76" y="228" fill="#ffc4da" font-family="monospace" font-size="22" letter-spacing="4">AI AGENTS + DEVELOPER TOOLS</text>
+</svg>
