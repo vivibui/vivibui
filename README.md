@@ -1,6 +1,6 @@
 <img src="./orbit.svg" width="100%" alt="Vivian Bui — AI + Data + Cloud">
 
-I build AI and data solutions on AWS.
+Hi, I’m Vivian! 👋 I build AI and data solutions on AWS.
 
 ## ✦ Open source on AWS
 
