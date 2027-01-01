@@ -22,5 +22,7 @@
 
 - **[Emergency Room Simulation](https://github.com/vivibui/er-sim)** — A simulation study in Python and R comparing how different rules for assigning beds after triage affect patient wait times as the emergency room fills up.
 - **[Policy Research](https://github.com/vivibui/policy-research)** — Four data studies on election irregularities in Russia, ideology on the U.S. Supreme Court, financial literacy across demographic groups, and healthcare spending in Kenya.
+- **[Blue Moon Cinema](https://github.com/vivibui/bluemoon)** — A movie booking app built with JavaScript and Spring Boot. Moviegoers can browse showtimes by date, reserve seats, and review past bookings.
+- **[Political Tweets](https://github.com/vivibui/political-tweets)** — An R study that uses text classification to track how the volume of political tweets changed during the early months of the COVID-19 pandemic.
 
 [Explore my public pull requests ↗](https://github.com/search?q=author%3Avivibui+is%3Apr+is%3Apublic&type=pullrequests)
