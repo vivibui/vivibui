@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./orbit-still.svg">
-  <img src="./orbit.svg" width="100%" alt="Vivian Bui — AI + Data + Cloud">
-</picture>
+<img src="./orbit-star.svg" width="100%" alt="Vivian Bui — AI + Data + Cloud">
 
 ## ✦ Open source on AWS
 
